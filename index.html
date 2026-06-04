@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuotePulse</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Three.js canvas -->
+  <canvas id="c"></canvas>
+
+
+
+  <!-- Top bar -->
+  <div id="topbar">
+    <div class="brand"><em>QuotePulse</em></div>
+  </div>
+
+  <!-- Main quote display -->
+  <div id="ui">
+    <div id="quote-wrap">
+      <div class="deco-line"></div>
+      <span class="quote-symbol">"</span>
+      <p id="quote-text">The only way to do great work is to love what you do.</p>
+      <div id="author-wrap">
+        <div class="author-line-decor"></div>
+        <div>
+          <div id="author-name">Steve Jobs</div>
+          <div id="author-sub">Apple Co-founder</div>
+        </div>
+        <div class="author-line-decor"></div>
+      </div>
+      <div id="cat-pill">
+        <span class="pill-dot"></span>
+        <span id="cat-label">Success</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom controls -->
+  <div id="controls">
+    <div class="filters" id="filters">
+      <button class="ftab active" data-cat="all">All</button>
+      <button class="ftab" data-cat="wisdom">Wisdom</button>
+      <button class="ftab" data-cat="courage">Courage</button>
+      <button class="ftab" data-cat="creativity">Creativity</button>
+      <button class="ftab" data-cat="life">Life</button>
+      <button class="ftab" data-cat="success">Success</button>
+    </div>
+    <div class="actions">
+      <button class="act-btn" id="copy-btn" title="Copy quote">⧉</button>
+      <button id="gen-btn">
+        <span class="btn-spin">↻</span> New Quote
+      </button>
+    </div>
+  </div>
+
+  <!-- Progress bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Keyboard hint -->
+  <div id="keyhint">
+    <div class="key">→</div>
+    <div class="key">␣</div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+  <!-- Scripts: Three.js → app -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
